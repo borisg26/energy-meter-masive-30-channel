@@ -27,5 +27,6 @@ Accuracy & Calibration:
 
     High-precision mode: External calibration is required to achieve an overall system error of <0.3%.
 
+![BL0910 30-CH PCB Layout](tarjeta.jpg)
 
    
