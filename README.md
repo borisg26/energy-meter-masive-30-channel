@@ -28,5 +28,4 @@ Accuracy & Calibration:
     High-precision mode: External calibration is required to achieve an overall system error of <0.3%.
 
 
-    <img width="1176" height="654" alt="tarjeta" src="https://github.com/user-attachments/assets/cdbe29f8-b232-4f42-be34-7a783047434c" />
-
+   
