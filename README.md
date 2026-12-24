@@ -33,4 +33,5 @@ Accuracy & Calibration:
 ![BL0910 30-CH PCB Layout](pcb3.jpg)
 ![BL0910 30-CH PCB Layout](pcb4.jpg)
 ![BL0910 30-CH PCB Layout](pcb5.jpg)
+![BL0910 30-CH PCB Layout](pcb6.jpg)
    
